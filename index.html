@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Logoo</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%97%8D%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <h1>◍ Logoo</h1>
+ <div class="hr">Grid <span class="chips" id="grids"></span><button id="theme">☀ Light</button></div>
+</header>
+<main>
+ <div>
+  <div class="card" id="stage">
+   <svg id="ed" viewBox="0 0 400 400"><rect id="bgr" width="400" height="400" fill="none"/><g id="grid"></g><g id="art"></g><g id="hits"></g></svg>
+  </div>
+  <p class="hint">Click a dot to add it. Click a selected dot to edit it, click again to remove it.</p>
+  <div class="act" style="margin-top:10px"><button id="clear">Clear dots</button><button id="reset">Reset all</button></div>
+ </div>
+ <aside class="card">
+  <div class="sec"><h2>Dots</h2>
+   <div class="row"><label id="dsL">Selected dot size</label><input type="range" id="ds" min="4" max="90" value="30"><output id="dsO">30</output></div>
+   <div class="chips"><button id="allB">Apply size to all dots</button></div>
+  </div>
+  <div class="sec"><h2>Goo effect</h2>
+   <div class="row"><label>Reach</label><input type="range" id="reach" min="0" max="10" value="5"><output id="reachO">5</output></div>
+   <div class="row"><label>Smoothness</label><input type="range" id="smooth" min="1" max="10" value="6"><output id="smoothO">6</output></div>
+  </div>
+  <div class="sec"><h2>Colors</h2>
+   <div class="row"><label>Dots</label><input type="color" id="cd"></div>
+   <div class="row"><label>Background</label><button id="bgB">None</button><input type="color" id="cb"></div>
+  </div>
+  <div class="sec"><h2>Export size (px)</h2><div class="chips" id="sizes"></div></div>
+  <div class="act"><button class="p" id="svgB">Export SVG</button><button class="p" id="pngB">Export PNG</button></div>
+ </aside>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

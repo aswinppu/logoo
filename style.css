@@ -1,0 +1,26 @@
+:root{--bg:#0f1115;--panel:#181b22;--line:#2a2f3a;--text:#e8eaf0;--mute:#8b93a3;--acc:#6ea8ff;--grid:#262b36;--canvas:#12151b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+:root[data-theme="light"]{--bg:#f3f4f7;--panel:#fff;--line:#dcdfe6;--text:#1b1e26;--mute:#667085;--acc:#2f6df6;--grid:#e0e4ec;--canvas:#fafbfc;color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line)}
+h1{font-size:18px;margin:0;font-weight:700;letter-spacing:.02em}
+.hr{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:12px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;padding:16px;max-width:1040px;margin:0 auto}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+#stage{display:flex;justify-content:center;background:var(--canvas)}
+svg#ed{width:100%;max-width:560px;height:auto;touch-action:manipulation}
+.sec{margin-bottom:16px}.sec h2{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.row{display:flex;align-items:center;gap:10px;margin:8px 0}.row label{flex:1}
+.row output{width:34px;text-align:right;color:var(--mute);font-variant-numeric:tabular-nums}
+input[type=range]{flex:1.4;accent-color:var(--acc)}
+input[type=color]{width:34px;height:26px;border:1px solid var(--line);border-radius:6px;background:none;padding:0}
+button{font:inherit;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+button:hover{border-color:var(--acc)}button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled,input:disabled{opacity:.4;cursor:not-allowed}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{font-size:12px;padding:5px 8px}
+.chips small{display:block;opacity:.7;font-size:10px}
+.act{display:flex;gap:8px}.act button{flex:1}.act .p{background:var(--acc);border-color:var(--acc);color:#fff}
+.hint{color:var(--mute);font-size:12px;margin:8px 0 0;text-align:center}
